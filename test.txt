@@ -1,0 +1,33 @@
+Category	Sub category	Tagging with Key word
+IV issue	Capital Issue	Any invoice issue where Capital or capex word is mentioned, No claim certificate, JMR sheet, Material reconcilation statement
+ 	DS Invoiceu ploading Error	Invoice upload, Digital Signature
+ 	E-invoice submission	E-Invoice
+ 	E-Invoice tagging in vendor master	Not required
+ 	FI IV issue	Not required
+ 	Freight outward Issue	Not required
+ 	GST Issue	GST
+ 	Other	If issue is not clear
+ 	Service Issue	If HRM, SES word is mentioned
+ 	SPC Issue	Not required
+ 	Supply Issue	If GRN, Freight word is mentioned
+ 	TDS Issues	TDS
+ 	Vendor follow up by Helpdesk	Not required
+ 	 	 
+Pending Payment	Credit Note	Credit note
+ 	Debit Note	Debit note
+ 	LD Deduction	Late delivery, LD
+ 	Payment advise	Payment advise
+ 	Other	If payment is mentioned in keyword, However appropriate sub category not mentioned
+ 	Payment Block	If keyword Block is mentioned
+ 	Payment deduction	Payment deduction
+ 	Pending Payment not due/Overdue	If keyword Overdue payment is mentioned
+ 	Retention Block	If Retention word is mentioned
+ 	 	 
+Other	Others	 
+
+Go through the folder and understand all the file.
+the changes i want you to make is, in the main.py file i have written nodes and edges i want the logic in such a way that.
+start and  do basic checks then check if sub category is in the input. 
+if yes check if attachments are there in the input, if sub category is not there then get_subcategory. 
+if attachments is not there then go for get invoice also after get_subcategory it should connect to checking attachments, if attachments are ther then connect to open attachments.
+ 
